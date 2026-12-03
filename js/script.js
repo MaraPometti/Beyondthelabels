@@ -468,7 +468,7 @@ var fabrics = ["cotton","silk","viscose","modalandlyocell","elastane","polyester
 
 //var fabric = ["cotton", "Silk", "Viscose", "ModalandLyocell", "Elastane", "Polyester", "Acrylic", "BastFibres", "Nylo", "Wool"];
 
-var fileName = "fabrics_pollution.csv";
+var fileName = "data/fabrics_pollution.csv";
 
 
 d3.csv(fileName, function(error, data){
@@ -493,7 +493,7 @@ d3.csv(fileName, function(error, data){
 var makeVis = function(effectMap) {
 
 
-  var margin = {top: 100, right: 100, bottom: 100, left: 100},
+  var margin = {top: 30, right: 100, bottom: 100, left: 50},
     w = 600 - margin.left - margin.right,
     h = 500 - margin.top - margin.bottom;
 
