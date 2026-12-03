@@ -80,7 +80,7 @@ body {
   background-color: rgba(0,0,0,0.65);
   font-size: 18px;
   display: block;
-  font-family: "Avenir" serif;
+  font-family: georgia, "times new roman", times, serif;
   line-height: 1.80;
   -webkit-font-smoothing: antialiased;
 }
@@ -138,7 +138,7 @@ body {
   flex-direction: column;
   position: relative;
   max-width: 100%;
-  height: auto;
+  height: 2000px;
   margin: 0 auto;
   left: 0;
   right: 0;
@@ -159,7 +159,7 @@ body {
   float: left;
   display: block;
   position: relative;
-  font-family: font-family: 'Quicksand', sans-serif;
+  font-family: georgia, "times new roman", times, serif;
   font-weight: 400;
   font-size: 4rem;
   line-height: 1.75em;
@@ -182,7 +182,7 @@ body {
   margin-right: auto;
   background-color: white;
   font-size: 18px;
-  font-family: font-family: 'Quicksand', sans-serif;
+  font-family: georgia, "times new roman", times, serif;
   line-height: 1.80;
 
 }
@@ -195,7 +195,7 @@ body {
   margin-right: auto;
   background-color: white;
   font-size: 18px;
-  font-family: font-family: 'Quicksand', sans-serif;
+  font-family: georgia, "times new roman", times, serif;
   line-height: 1.80;
 
 }
@@ -233,7 +233,7 @@ body {
 
 
 #instruction  {
-  width: 59%;
+  width: 77%;
   font-size: 18px;
   font-weight: 600;
   font-family: "FranklinITCProThin",Helvetica,Arial,sans-serif;
@@ -663,9 +663,10 @@ body {
 .bar {
   width: 28px;
   height: 55px;
-  background-color: #5a3ec8;
+  background: #ccc;
   float: left;
   margin: 5px;
+  border: 1px solid grey;
 
 }
 
@@ -819,13 +820,11 @@ select option {
 
 #drop {
   height: auto;
-  margin-top: 5%;
-  margin-left: 8%;
 }
 
 .selector {
   border: 0.4px lightgrey;
-  width: 16%;
+  width: 20%;
   height: 40px;
   border-radius: 10px;
   outline: none;
@@ -1489,7 +1488,7 @@ select option {
 .bar {
     width: 13px;
     height: 41px;
-    background-color: rgb(90, 62, 200);;
+    background: #ccc;
     float: left;
     margin: 5px;
     border: 1px solid grey;
